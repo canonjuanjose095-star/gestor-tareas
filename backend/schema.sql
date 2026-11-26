@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS gestor_tareas
+CHARACTER SET utf8mb4;
+
+USE gestor_tareas;
+
+CREATE TABLE IF NOT EXISTS tareas (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(80) NOT NULL
+);      
